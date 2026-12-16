@@ -36,3 +36,4 @@ html.embed,html.embed body{background:transparent}
 @media(max-width:700px){.frame iframe{height:476px}.frame{padding:8px}.stage main,main,.mast{width:calc(100% - 24px)}.intro h1{font-size:clamp(3.85rem,15vw,6rem)}.mast{padding:12px 0}}
 @media (min-width:701px) and (max-width:814px){.frame iframe{height:478px}}
 .frame-notes iframe{height:490px}
+.frame-lookup iframe{height:525px}
