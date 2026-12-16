@@ -1,0 +1,11 @@
+{
+  "name": "@brajesh31-dev/quay-notes",
+  "version": "1.0.0",
+  "description": "A numbered disclosure group with plain-text rich emphasis.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {"type": "git", "url": "git+https://github.com/brajesh31-dev/headland-cards.git", "directory": "quay-notes"},
+  "exports": {".": "./index.js", "./notes.css": "./notes.css"},
+  "files": ["index.js", "notes.css", "README.md", "LICENSE"],
+  "publishConfig": {"registry": "https://npm.pkg.github.com"}
+}
