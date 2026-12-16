@@ -4,7 +4,8 @@ A collection of interactive image reveals and disclosures for the open web. The 
 
 - [Live gallery](https://brajesh31-dev.github.io/headland-cards/)
 - [Full Expand Image Cards demo](https://brajesh31-dev.github.io/headland-cards/expand-image-cards/full.html)
-- [Component API](expand-image-cards/README.md)
+- [Expand Image Cards API](expand-image-cards/README.md)
+- [Tide Archive API](tide-archive/README.md)
 - [Accessibility and motion](docs/ACCESSIBILITY.md)
 
 ## Local use
