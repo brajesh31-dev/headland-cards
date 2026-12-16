@@ -1,0 +1,11 @@
+shoreline-faq{display:block;width:min(100%,850px);margin:auto;color:#263a32;padding-inline:3px}
+shoreline-faq details{border-bottom:1px solid #d4d8ca}
+shoreline-faq summary{position:relative;display:flex;justify-content:space-between;align-items:center;gap:18px;list-style:none;cursor:pointer;padding:12px 8px;min-height:52px;font:580 clamp(.86rem,2vw,1.08rem)/1.25 system-ui,sans-serif;color:#273b33}
+shoreline-faq summary:hover{color:#226044;background:#f5f7ec}
+shoreline-faq summary:focus-visible{outline:2px solid #456047;border-radius:3px;outline-offset:-1px}
+shoreline-faq summary::-webkit-details-marker{display:none}
+shoreline-faq summary svg{flex:0 0 17px;width:17px;height:17px;stroke:currentColor;stroke-width:1.7;fill:none;transition:transform .3s}
+shoreline-faq details[open] summary svg{transform:rotate(180deg)}
+shoreline-faq details p{font:.84rem/1.55 system-ui,sans-serif;color:#4b6153;max-width:70ch;margin:0;padding:0 8px 16px}
+@supports selector(details::details-content){shoreline-faq{interpolate-size:allow-keywords}shoreline-faq details::details-content{height:0;opacity:0;overflow:clip;transition:height .3s cubic-bezier(.22,.67,.23,1),opacity .23s,content-visibility .3s allow-discrete}shoreline-faq details[open]::details-content{height:auto;opacity:1}}
+@media(prefers-reduced-motion:reduce){shoreline-faq *{transition:none!important}shoreline-faq details::details-content{transition:none!important}}
