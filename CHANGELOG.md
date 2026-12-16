@@ -1,6 +1,7 @@
 # Changelog
 
-## Unreleased
+## v1.0.0
 
-- Added Expand Image Cards with a compact autoplay showcase and independent full demo.
-- Added keyboard, touch, responsive layout and reduced-motion behavior.
+- Added six original image and disclosure components with full, interactive previews.
+- Added reduced-motion handling, in-view autoplay and keyboard or native disclosure controls.
+- Added separate package archives, a collection package and complete gallery starter.
