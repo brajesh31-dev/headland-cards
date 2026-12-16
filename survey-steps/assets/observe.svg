@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="500" viewBox="0 0 720 500">
+<defs><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0v26" fill="none" stroke="#355e57" opacity=".2"/></pattern></defs>
+<rect width="720" height="500" fill="#cadbd0"/><rect x="0" y="0" width="720" height="500" fill="url(#grid)"/>
+<g stroke="#355e57" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M0 310Q160 210 260 286T470 276Q600 200 720 236V500H0Z" fill="#aac6b8"/><path d="M0 405Q120 350 220 367T425 344 720 328V500H0Z" fill="#648b7d"/><circle cx="515" cy="139" r="55" fill="#f6d58d"/><path d="M46 352 164 311 250 319 370 280 473 310 636 260" stroke-width="3"/><path d="M196 174h126m-63-63v126" stroke-dasharray="6 7"/><circle cx="259" cy="174" r="39"/></g>
+<rect x="24" y="24" width="672" height="452" rx="7" fill="none" stroke="#355e57" opacity=".46"/>
+<path d="M43 68v-25h25m609 25v-25h-25m-609 389v25h25m609-25v25h-25" fill="none" stroke="#355e57"/>
+<text x="46" y="91" font-family="monospace" font-size="13" letter-spacing="3" fill="#355e57">FIELD PLATE 01</text><rect x="46" y="105" width="26" height="3" fill="#a14b27"/>
+</svg>
