@@ -23,3 +23,11 @@ test('emphasizes exact phrases without matching substrings',()=>{
 test('treats regular expression syntax and HTML as text',()=>{
   assert.deepEqual(emphasize('<a+b>',['a+b']),[[null,'<'],['strong','a+b'],[null,'>']]);
 });
+import {queryTokens,matchesQuery} from '../wayfinder-questions/index.js';
+test('matches published terms without a network or invented answers',()=>{
+  assert.deepEqual(queryTokens('Café, CAFÉ; trails'),['cafe','trails']);
+  assert.equal(matchesQuery('Ferry runs in the afternoon','Can I take the afternoon ferry?'),true);
+  assert.equal(matchesQuery('Ferry runs in the afternoon','Is there a férry?'),true);
+  assert.equal(matchesQuery('Ferry runs in the afternoon','afternoon férry'),true);
+  assert.equal(matchesQuery('Ferry runs in the afternoon','airplane'),false);
+});
