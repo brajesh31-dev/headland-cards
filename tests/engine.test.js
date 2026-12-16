@@ -16,3 +16,10 @@ test('supports first and last selection and empty states',()=>{
  assert.equal(adjacentCard(0,'End',3),2);
  assert.equal(adjacentCard(0,'End',0),-1);
 });
+import {emphasize} from '../quay-notes/index.js';
+test('emphasizes exact phrases without matching substrings',()=>{
+  assert.deepEqual(emphasize('Blue gate, blue, blueberry.',['blue gate'],['blue']),[['strong','Blue gate'],[null,', '],['em','blue'],[null,', blueberry.']]);
+});
+test('treats regular expression syntax and HTML as text',()=>{
+  assert.deepEqual(emphasize('<a+b>',['a+b']),[[null,'<'],['strong','a+b'],[null,'>']]);
+});
