@@ -7,3 +7,5 @@
 - [Quay Notes](quay-notes/README.md): phrase emphasis in a numbered disclosure group.
 - [Shoreline FAQ](shoreline-faq/README.md): multi-open progressive native details.
 - [Wayfinder Questions](wayfinder-questions/README.md): authored FAQ with local answer lookup.
+- [Survey Steps](survey-steps/README.md): synchronized process steps and direction-aware art.
+- [Collection release](docs/COLLECTION-RELEASE.md): per-component and umbrella installation.
