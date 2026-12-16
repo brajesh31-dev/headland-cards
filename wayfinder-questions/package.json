@@ -1,0 +1,11 @@
+{
+  "name": "@brajesh31-dev/wayfinder-questions",
+  "version": "1.0.0",
+  "description": "An accessible collapsible FAQ and local field-answer search.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {"type": "git", "url": "git+https://github.com/brajesh31-dev/headland-cards.git", "directory": "wayfinder-questions"},
+  "exports": {".": "./index.js", "./questions.css": "./questions.css"},
+  "files": ["index.js", "questions.css", "README.md", "LICENSE"],
+  "publishConfig": {"registry": "https://npm.pkg.github.com"}
+}
