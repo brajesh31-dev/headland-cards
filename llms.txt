@@ -4,3 +4,4 @@
 - [Expand Image Cards](expand-image-cards/README.md): standalone JS, CSS and interaction contract.
 - [Accessibility](docs/ACCESSIBILITY.md): keyboard, reduced motion and autoplay.
 - [Tide Archive](tide-archive/README.md): standalone five-plate media rail.
+- [Quay Notes](quay-notes/README.md): phrase emphasis in a numbered disclosure group.
