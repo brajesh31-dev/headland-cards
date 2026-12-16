@@ -1,6 +1,6 @@
 # Code of conduct
 
-Afterlight welcomes people of all experience levels. Review work rather than people, explain feedback in concrete terms, and respect different languages, access needs, and working styles.
+Headland Cards welcomes people of all experience levels. Review work rather than people, explain feedback in concrete terms, and respect different languages, access needs, and working styles.
 
 Harassment, threats, discriminatory language, publishing someone's private information, and sharing private files without permission are not acceptable. Maintainers can remove harmful content, close conversations, or restrict participation. Moderation decisions should focus on observable behavior and the safety of participants.
 
