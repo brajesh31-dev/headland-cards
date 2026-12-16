@@ -21,7 +21,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: node --test tests/engine.test.js
-      - run: python -m pip install playwright==1.62.0 && python -m playwright install --with-deps chromium
+      - run: python -m pip install -r requirements-browser.txt && python -m playwright install --with-deps chromium
       - run: |
           python -m http.server 8765 --bind 127.0.0.1 &
           until curl --fail --silent http://127.0.0.1:8765/ >/dev/null; do sleep 1; done
@@ -30,7 +30,7 @@ jobs:
         run: |
           mkdir _site
           cp index.html gallery.css gallery.js llms.txt _site/
-          cp -R expand-image-cards tide-archive quay-notes shoreline-faq wayfinder-questions _site/
+          cp -R expand-image-cards tide-archive quay-notes shoreline-faq wayfinder-questions survey-steps _site/
           printf '%s\n' "$GITHUB_SHA" > _site/revision.txt
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v4
