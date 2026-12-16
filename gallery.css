@@ -37,3 +37,5 @@ html.embed,html.embed body{background:transparent}
 @media (min-width:701px) and (max-width:814px){.frame iframe{height:478px}}
 .frame-notes iframe{height:490px}
 .frame-lookup iframe{height:525px}
+.frame-steps iframe{height:460px}
+@media(max-width:630px){.frame-steps iframe{height:485px}}
