@@ -1,0 +1,11 @@
+{
+  "name": "@brajesh31-dev/expand-image-cards",
+  "version": "1.0.0",
+  "description": "Browser-native expandable image cards with accessible keyboard and touch controls.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {"type": "git", "url": "git+https://github.com/brajesh31-dev/headland-cards.git", "directory": "expand-image-cards"},
+  "exports": {".": "./index.js", "./cards.css": "./cards.css"},
+  "files": ["index.js", "cards.css", "README.md", "LICENSE"],
+  "publishConfig": {"registry": "https://npm.pkg.github.com"}
+}
