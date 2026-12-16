@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Expand Image Cards · Headland Cards</title>
+<link rel="stylesheet" href="../gallery.css"><link rel="stylesheet" href="cards.css">
+<script type="module" src="demo.js"></script>
+</head>
+<body>
+<header class="mast"><a href="../">↖ Headland Cards</a><b>01 / Full demo</b></header>
+<div class="stage"><main>
+<header class="detail-head full-only"><p class="micro">Three routes along the water</p><h1>The quiet edge of land.</h1><p>A dune, a harbor, and a headland. The first route is open; select another photo to read its field note.</p></header>
+<div class="section-bar"><p class="micro">Coastal field survey / 01–03</p><button class="tour" type="button" aria-pressed="false">Pause motion</button></div>
+<div class="headland-container">
+<expand-image-cards autoplay aria-label="Coastal routes" role="region">
+<article data-card data-active style="--fallback:#585841;--position:50% 54%">
+<img src="assets/dunes.webp" alt="" width="720" height="960" fetchpriority="high">
+<button data-select aria-label="Select Dune Passage" aria-expanded="true"><span data-label>01 / The dunes</span><span data-icon aria-hidden="true">+</span></button>
+<div data-copy><h3>Dune Passage.</h3><div data-detail><div><p>Follow the marram grass to a black-sand beach below the sea stacks.</p><a href="#dune-notes">Read field note <span aria-hidden="true">↗</span></a></div></div></div></article>
+<article data-card style="--fallback:#405960;--position:52% 53%">
+<img src="assets/harbor.webp" alt="" width="720" height="960">
+<button data-select aria-label="Select Lowwater Harbor" aria-expanded="false"><span data-label>02 / The harbor</span><span data-icon aria-hidden="true">+</span></button>
+<div data-copy><h3>Lowwater Harbor.</h3><div data-detail inert aria-hidden="true"><div><p>Old net sheds and painted buoys gather around a little working harbor.</p><a href="#harbor-notes">Read field note <span aria-hidden="true">↗</span></a></div></div></div></article>
+<article data-card style="--fallback:#56634b;--position:49% 39%">
+<img src="assets/headland.webp" alt="" width="720" height="960">
+<button data-select aria-label="Select North Light" aria-expanded="false"><span data-label>03 / The headland</span><span data-icon aria-hidden="true">+</span></button>
+<div data-copy><h3>North Light.</h3><div data-detail inert aria-hidden="true"><div><p>A narrow path over granite ends where the lighthouse looks out to sea.</p><a href="#light-notes">Read field note <span aria-hidden="true">↗</span></a></div></div></div></article>
+</expand-image-cards>
+</div>
+<section class="trip-notes full-only" aria-label="Field notes">
+<article id="dune-notes"><h2>Dune Passage</h2><p>Watch for the stacks where the grass gives way to the tideline.</p></article>
+<article id="harbor-notes"><h2>Lowwater Harbor</h2><p>The narrow dock puts the old net sheds and working boats at eye level.</p></article>
+<article id="light-notes"><h2>North Light</h2><p>The stone path reaches the lighthouse at the windward end of the headland.</p></article>
+</section>
+</main></div></body></html>
