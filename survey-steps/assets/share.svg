@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="500" viewBox="0 0 720 500">
+<defs><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0v26" fill="none" stroke="#30574c" opacity=".2"/></pattern></defs>
+<rect width="720" height="500" fill="#c8d6c9"/><rect x="0" y="0" width="720" height="500" fill="url(#grid)"/>
+<g stroke="#30574c" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M0 374Q152 324 266 352T500 318 720 340V500H0Z" fill="#719988"/><path d="m160 194 179-103 209 103-198 141Z" fill="#f4e7c6"/><path d="m160 194 65 191 125-50m198-141-57 174-141-33" fill="#d6bd94"/><path d="m258 192 99 55 103-55m-103 55 7-101" stroke-width="3"/><path d="m282 128-65-32m260 20 53-27" stroke="#9a462d" stroke-dasharray="8 7" stroke-width="3"/></g>
+<rect x="24" y="24" width="672" height="452" rx="7" fill="none" stroke="#30574c" opacity=".46"/>
+<path d="M43 68v-25h25m609 25v-25h-25m-609 389v25h25m609-25v25h-25" fill="none" stroke="#30574c"/>
+<text x="46" y="91" font-family="monospace" font-size="13" letter-spacing="3" fill="#30574c">FIELD PLATE 05</text><rect x="46" y="105" width="26" height="3" fill="#9a462d"/>
+</svg>
