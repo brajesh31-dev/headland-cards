@@ -1,0 +1,5 @@
+# Headland Cards
+> Browser-native image reveals and disclosures.
+- [Gallery](https://brajesh31-dev.github.io/headland-cards/)
+- [Expand Image Cards](expand-image-cards/README.md): standalone JS, CSS and interaction contract.
+- [Accessibility](docs/ACCESSIBILITY.md): keyboard, reduced motion and autoplay.
