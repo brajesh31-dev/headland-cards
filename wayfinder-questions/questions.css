@@ -1,0 +1,21 @@
+wayfinder-questions{display:grid;grid-template-columns: minmax(132px,.72fr) minmax(0,1.5fr);gap:clamp(12px,6vw,70px);max-width:880px;margin:auto;color:#243930}
+wayfinder-questions h2{font:400 clamp(1.7rem,4vw,2.65rem)/1 Georgia,serif;letter-spacing:-.065em;margin:2px 0 12px}
+wayfinder-questions [data-intro]{color:#506354;font:.83rem/1.5 system-ui,sans-serif;max-width:21ch;margin:0}
+wayfinder-questions [data-question]{border-bottom:1px solid #d5dccc}
+wayfinder-questions [data-question][hidden]{display:none}
+wayfinder-questions [data-question]>button{display:grid;grid-template-columns:1fr 15px;align-items:center;gap:8px;padding:10px 4px;min-height:43px;width:100%;text-align:left;background:none;border:0;color:inherit;font:620 .83rem/1.4 system-ui,sans-serif;cursor:pointer}
+wayfinder-questions [data-question]>button:hover{color:#2e674c}
+wayfinder-questions svg{width:14px;height:14px;stroke:currentColor;stroke-width:1.65;fill:none;transition:transform .25s}
+wayfinder-questions [data-open] svg{transform:rotate(180deg)}
+wayfinder-questions [data-response]{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .33s cubic-bezier(.22,.61,.25,1),opacity .2s}
+wayfinder-questions [data-open] [data-response]{grid-template-rows:1fr;opacity:1}
+wayfinder-questions [data-response]>div{overflow:hidden}
+wayfinder-questions [data-response] p{font:.79rem/1.5 system-ui,sans-serif;color:#4b6153;margin:0;padding:0 4px 11px}
+wayfinder-questions form{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:5px;margin:9px 0 0;border-bottom:1px solid #bccbb4;padding:6px 0}
+wayfinder-questions form input,wayfinder-questions form button{min-width:0;border:0;padding:8px 5px;background:#fffef9;color:#233c2e;font:inherit;border-radius:7px}
+wayfinder-questions form button{border:1px solid #cad6bf;cursor:pointer;font-size:.78rem;padding-inline:8px}
+wayfinder-questions form button[type=submit]{background:#e9efdb;font-weight:700}
+wayfinder-questions button:focus-visible,wayfinder-questions input:focus-visible{outline:2px solid #3b6049;outline-offset:-2px}
+wayfinder-questions output{display:block;min-height:1.1rem;font-size:.75rem;color:#4a6254;margin-top:5px}
+@media(max-width:530px){wayfinder-questions{grid-template-columns:1fr;gap:13px}wayfinder-questions h2{margin:0}wayfinder-questions [data-intro]{max-width:none;margin-top:3px}}
+@media(prefers-reduced-motion:reduce){wayfinder-questions *{transition:none!important}}
