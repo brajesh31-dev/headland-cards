@@ -1,0 +1,24 @@
+survey-steps{display:grid;grid-template-columns:1fr 1.05fr;align-items:start;gap:clamp(10px,4vw,48px);width:min(100%,1030px);margin:auto;color:#213831}
+survey-steps [data-step]{border-bottom:1px solid #d2d8cc;transition:background .3s;border-radius:0}
+survey-steps [data-step][data-active]{background:#f3f5e9;border-color:#c9d2bd;border-radius:10px}
+survey-steps button{display:grid;grid-template-columns:1.55rem 1fr 1.5rem;align-items:center;gap:8px;min-height:48px;width:100%;border:0;text-align:left;background:none;color:inherit;cursor:pointer;padding:6px 10px}
+survey-steps button:hover{color:#34634a}
+survey-steps button:focus-visible{outline:2px solid #395a45;outline-offset:-2px;border-radius:8px}
+survey-steps button [data-count]{font:.65rem/1 ui-monospace,monospace;color:#506455}
+survey-steps button [data-title]{font:400 clamp(1.32rem,3vw,2.22rem)/1.05 Georgia,serif;letter-spacing:-.045em}
+survey-steps button [data-arrow]{font:400 1.05rem/1 system-ui;transition:transform .35s}
+survey-steps [data-active] [data-arrow]{transform:rotate(45deg)}
+survey-steps [data-step-note]{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .43s cubic-bezier(.23,.63,.2,1),opacity .23s}
+survey-steps [data-step-note]>div{overflow:hidden}
+survey-steps [data-active] [data-step-note]{grid-template-rows:1fr;opacity:1}
+survey-steps p{padding:0 13px 12px 2.75rem;margin:0;font:.82rem/1.5 system-ui,sans-serif;color:#4c6154}
+survey-steps [data-visual]{isolation:isolate;overflow:hidden;aspect-ratio:1.43;position:relative;border-radius:13px;background:#c6d6cd}
+survey-steps figure{position:absolute;inset:0;margin:0;visibility:hidden;opacity:0;transform:translateY(18%);transition:transform .62s cubic-bezier(.24,.7,.2,1),opacity .38s,visibility 0s .62s}
+survey-steps[data-backward] figure{transform:translateY(-18%)}
+survey-steps figure[data-active]{visibility:visible;opacity:1;transform:none;z-index:2;transition:transform .62s cubic-bezier(.24,.7,.2,1),opacity .35s,visibility 0s}
+survey-steps figure[data-before]{visibility:visible;opacity:.1;transform:translateY(-12%);z-index:1}
+survey-steps[data-backward] figure[data-before]{transform:translateY(12%)}
+survey-steps img{width:100%;height:100%;display:block;object-fit:cover}
+survey-steps figcaption{position:absolute;left:11px;bottom:10px;background:#eef2e1;color:#2d483c;border-radius:100px;padding:5px 9px;font:.65rem/1.05 ui-monospace,monospace}
+@media(max-width:630px){survey-steps{grid-template-columns:1fr;gap:12px}survey-steps [data-visual]{order:-1;aspect-ratio:2.3}survey-steps button{min-height:39px}}
+@media(prefers-reduced-motion:reduce){survey-steps *{transition:none!important}}
